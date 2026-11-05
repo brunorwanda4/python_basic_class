@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 class Passenger:
     def __init__(self, name, location, destination, date):
         self.name = name
